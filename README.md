@@ -14,6 +14,6 @@ both are free. if one breaks, open an issue on its page and tell me what you pre
 
 ### come and sit on the nose
 
-there's a propeller hat with your name on it in [the meadow](https://discord.gg/5vVY5JHUvr), my Discord.
+there's a propeller hat with your name on it in [the meadow](https://discord.gg/4pSBaJEktU), my Discord.
 
 <sub>the trainers are an unofficial fan project. World of Warcraft belongs to Blizzard Entertainment.</sub>
