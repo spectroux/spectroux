@@ -13,7 +13,7 @@ mage on WoW Forever, trying my best. i raid, i cook (literally and figuratively)
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/spectroux/BlastCue"><img src="pictures/blast-cue.png" width="100%" alt="The bar saying Arcane Blast, then Fireball, then Arcane Missiles."></a><br><b><a href="https://github.com/spectroux/BlastCue">Blast Cue</a></b><br>one bar for mages that names your next spell, and says when to stop building Arcane Blast.</td>
-<td width="50%" valign="top"><a href="https://github.com/spectroux/PocketTweaks"><img src="pictures/pocket-tweaks.png" width="100%" alt="The Pocket Tweaks character window, with gear, item levels and stats."></a><br><b><a href="https://github.com/spectroux/PocketTweaks">Pocket Tweaks</a></b><br>small fixes in one window, for any class. each one is off until you tick it. brand new, so still a beta.</td>
+<td width="50%" valign="top"><a href="https://github.com/spectroux/PocketTweaks"><img src="pictures/pocket-tweaks.png" width="100%" alt="The Pocket Tweaks character window, with gear, item levels and stats."></a><br><b><a href="https://github.com/spectroux/PocketTweaks">Pocket Tweaks</a></b><br>small fixes in one window, for any class. each one is off until you tick it. out now.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://discord.gg/4pSBaJEktU"><img src="pictures/spectroux-ui.png" width="100%" alt="A cast bar, Blast Cue, mana and a row of cooldowns."></a><br><b><a href="https://discord.gg/4pSBaJEktU">spectroux UI</a></b><br>the whole interface i play with, in one dark, flat style. coming soon, pictures in the Discord.</td>
