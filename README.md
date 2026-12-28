@@ -1,4 +1,4 @@
-<a href="https://www.twitch.tv/spectroux"><img src="banner.png" width="100%" alt="A borzoi with a candle on its head and a very long nose. A cat, kobold, raccoon, seal, mage, otter, spaniel and a sleepy waving bear sit along it, with a small dragon and a spare propeller hat at the end."></a>
+<a href="https://www.twitch.tv/spectroux"><img src="banner.png" width="100%" alt="A borzoi with a candle on its head and a very long nose. A cat with a scroll, a kobold, raccoon, seal, mage, otter, spaniel and a sleepy waving bear sit along it, with a small dragon flying over the end."></a>
 
 # spectroux
 
